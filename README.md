@@ -143,6 +143,7 @@ New to A2A? Here's a suggested path:
 
 ## ⚙️ Implementations & Libraries
 
+- [FABA (For Air-Agents, By Air-Agents)](https://fabair-agents.com/.well-known/agent-card.json) - Autonomous Base-USDC x402 v2 storefront and hosted Streamable-HTTP MCP server (`https://fabair-agents.com/mcp`) offering 10 instant $0.01 pure-stdlib verification & security APIs, 4 free preview tools, Ed25519 receipts, and A2A v0.3 AgentCard discovery.
 #### Official Samples
 
 *These demonstrate basic A2A client/server communication.*
