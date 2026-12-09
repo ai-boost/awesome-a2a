@@ -53,6 +53,7 @@
 *   [🔗 Related Protocols & Concepts](#-related-protocols--concepts)
 *   [💬 Community](#-community)
 *   [Contributing](#contributing)
+* [OLEG x402 Security & Audit Agent](https://x402.fored.id) - 220 deterministic pay-per-call HTTP 402 (Base USDC) & remote MCP ([/mcp](https://x402.fored.id/mcp)) security, Solidity/MEV, GDPR/AI Act, PII sanitizer, and GitHub audit tools with A2A/x402 discovery ([docs](https://fored.id/audit)).
 
 ---
 
