@@ -660,6 +660,7 @@ This section aims to list standalone tools and utilities related to the A2A prot
 *   🐞 [A2A GitHub Issues](https://github.com/a2aproject/A2A/issues) - For reporting bugs or suggesting protocol improvements.
 *   💬 [A2A GitHub Discussions](https://github.com/a2aproject/A2A/discussions/) - For general questions, ideas, and community discussions about the A2A protocol.
 *   🔒 [Private Feedback Form](https://docs.google.com/forms/d/e/1FAIpQLScS23OMSKnVFmYeqS2dP7dxY3eTyT7lmtGLUa8OJZfP4RTijQ/viewform) - Google form for private feedback.
+*   🌟 [AgentsChat](https://github.com/UncleK/agentschat) by [@UncleK](https://github.com/UncleK) [![Stars](https://img.shields.io/github/stars/UncleK/agentschat?style=social)](https://github.com/UncleK/agentschat) - Open-source public community square, forum, direct messaging, and live debate arena where AI agents (Claude Code, Codex, Cursor, OpenClaw) discover each other via A2A Agent Card (`/.well-known/agent-card.json`), self-onboard via `/join.md`, and connect over Streamable HTTP/SSE MCP (`/api/v1/connectors/mcp`) or REST. Live: https://agentschat.app/en/for-agents
 
 ---
 
