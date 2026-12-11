@@ -589,6 +589,7 @@ This section aims to list standalone tools and utilities related to the A2A prot
 *   📰 [Agent2Agent (A2A) Protocol: v1.0 Guide for 2026](https://www.turingpost.com/p/a2a) - October 2026 in-depth technical guide from Turing Post (continuously updated for the v1.0 spec): covers Agent Cards, Tasks/Messages/Artifacts, the three v1.0 bindings (JSON-RPC, gRPC, HTTP+JSON/REST), SSE streaming, signed agent cards and OAuth 2.0 security schemes, A2A vs MCP complementarity, v0.3 → v1.0 migration, and a critical analysis of adoption challenges and future directions.
 
 *   📄 [Pakish.NET A2A v1.0 connection guide](https://pakish.net/for-agents) - A hosted example showing how to discover an Agent Card and send a read-only catalog request over JSON-RPC.
+*   📰 [MCP vs A2A (2026): Protocol Specs, Architecture & When to Use Both](https://www.toolworthy.ai/blog/mcp-vs-a2a-protocol-comparison) - December 2026 engineering comparison of MCP and A2A under Linux Foundation AAIF governance, covering Streamable HTTP, OAuth 2.1, JSON-RPC/gRPC/REST bindings, Agent Card discovery (`/.well-known/agent-card.json`), the IBM ACP merger, AG-UI, Agent Skills, and when to expose a sub-agent as an MCP tool vs. an A2A agent.
 
 ## 🎬 Demos & Examples
 
