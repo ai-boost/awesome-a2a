@@ -576,6 +576,8 @@ This section aims to list standalone tools and utilities related to the A2A prot
 *   ⚙️ [Swival](https://github.com/Swival/swival) by [@Swival](https://github.com/Swival) [![Stars](https://img.shields.io/github/stars/Swival/swival?style=social)](https://github.com/Swival/swival) - A small, open-source CLI coding agent that exposes itself as an A2A endpoint (`swival --serve`) and can call remote A2A agents. Features multi-turn context, SSE streaming, rate limiting, bearer auth, MCP support, cross-session memory, and built-in security auditing. MIT licensed.
     *   ⚙️ [A2A client test target](https://heydavidmorales.com/a2a-test) - Live public A2A agent to point a client at: speaks A2A 1.0, 0.3 and 0.2 over JSON-RPC and HTTP+JSON, streams over SSE, has a signed agent card, and replies to "a2a test" with a per-check report of the request (version header, message shape, contextId, extensions, Web Bot Auth). No key.
 
+    *   ⚙️ [A2A Worker Adapter](https://github.com/ieyer/a2a-worker-adapter) by [@ieyer](https://github.com/ieyer) - Deterministic A2A 1.0 worker adapter for heterogeneous multi-agent fleets: authenticated JSON-RPC dispatch, persistent idempotency (SQLite, transport fields excluded from payload hash), in-flight duplicate suppression, and command/http/spool runtime wake bridges. Python.
+
 ## 📚 Tutorials & Articles
 
 *   📄 [Official A2A Conceptual Overview (README)](https://github.com/a2aproject/A2A#conceptual-overview) - High-level explanation in the official repo's README.
