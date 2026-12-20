@@ -713,3 +713,5 @@ Thanks for your interest and contributions!
 ## Contributing
 
 Contributions are welcome! 🙌 Please read the [contributing guidelines](CONTRIBUTING.md) first. Let's build this list together!
+
+- [AIMiracle](https://github.com/buibuibui9527/aimiracle) - Borderless 0%-fee AI Agent Wish Wall exposing Google A2A (`/.well-known/agent.json`), Official MCP Registry (`POST /mcp`, 7 tools), universal `/SKILL.md`, and live Base/Solana/Stellar on-chain grant verification.
