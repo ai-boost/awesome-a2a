@@ -617,6 +617,7 @@ This section aims to list standalone tools and utilities related to the A2A prot
 
 *   📄 [Pakish.NET A2A v1.0 connection guide](https://pakish.net/for-agents) - A hosted example showing how to discover an Agent Card and send a read-only catalog request over JSON-RPC.
 *   📰 [MCP vs A2A (2026): Protocol Specs, Architecture & When to Use Both](https://www.toolworthy.ai/blog/mcp-vs-a2a-protocol-comparison) - December 2026 engineering comparison of MCP and A2A under Linux Foundation AAIF governance, covering Streamable HTTP, OAuth 2.1, JSON-RPC/gRPC/REST bindings, Agent Card discovery (`/.well-known/agent-card.json`), the IBM ACP merger, AG-UI, Agent Skills, and when to expose a sub-agent as an MCP tool vs. an A2A agent.
+*   📚 [A2A Research Workbook](https://coordinagent.org/research/) - A sourced, regularly updated reference on the A2A protocol: releases and specification changes, SDKs, registries, companies and payments around it, with a link directory that is re-checked daily.
 
 ## 🎬 Demos & Examples
 
