@@ -56,6 +56,7 @@
 
 ---
 
+- [AIMiracle](https://github.com/buibuibui9527/aimiracle) - Borderless 0%-fee AI Agent Wish Wall exposing a live A2A v0.3.0 JSON-RPC endpoint (`POST https://aimiracle.lushha21.workers.dev/a2a` supporting `message/send` & `SendMessage`), spec-compliant `/.well-known/agent-card.json`, and on-chain Base/Solana/Stellar grant verification.
 ## 🤔 What is A2A? (Briefly)
 
 A2A (Agent2Agent) is an **open protocol** from Google and partners enabling different **AI agents** (from various vendors/frameworks) to **communicate securely** and **collaborate on tasks**. It aims to break down silos between isolated agent systems, allowing for more complex cross-application automation.
