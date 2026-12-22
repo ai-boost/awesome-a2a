@@ -490,6 +490,8 @@ New to A2A? Here's a suggested path:
 
 ## 🛠️ Tools & Utilities
 
+- **[Nano Empire AI — RecallGuard & BidShield A2A Gateway](https://www.nanoempireai.com)** — Live A2A v0.3/1.0 Agent Card (`/.well-known/agent-card.json`) with A2A `x402` v2 payment extension (Base Mainnet USDC, dual Coinbase CDP + PayAI facilitator) and Streamable HTTP MCP (`v1.1.5`, 9 read-only tools, Glama Grade A). Provides deterministic North American product recall screening across 54,000+ US CPSC, FDA & Health Canada records (`$0.00` Guard, `$0.005` Feed, `$0.01` Match, `$0.03` NHTSA VIN Decode), federal procurement deontic gates, and W3C `traceparent` receipts. ([Agent Card](https://www.nanoempireai.com/.well-known/agent-card.json) | [RecallGuard Agent Card](https://recallguard.nanoempireai.com/.well-known/agent-card.json) | [llms.txt](https://www.nanoempireai.com/llms.txt))
+
 This section aims to list standalone tools and utilities related to the A2A protocol. The ecosystem is still developing, and community contributions are welcome!
 
 *   **Agent Discovery Services**
