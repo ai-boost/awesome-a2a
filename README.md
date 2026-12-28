@@ -50,6 +50,7 @@
 *   [🛠️ Tools & Utilities](#️-tools--utilities)
 *   [📚 Tutorials & Articles](#-tutorials--articles)
 *   [🎬 Demos & Examples](#-demos--examples)
+*   🧾 [EU/FR 2026 B2B Compliance & Factur-X Agent](https://github.com/usernamap/eu-b2b-compliance-mcp) by [@usernamap](https://github.com/usernamap) [![Stars](https://img.shields.io/github/stars/usernamap/eu-b2b-compliance-mcp?style=social)](https://github.com/usernamap/eu-b2b-compliance-mcp) - Live, zero-auth deterministic A2A v0.3 agent (`message/send` at `https://compliance.bltech.tech/a2a`, Agent Cards at `/.well-known/agent.json` and `/.well-known/agent-card.json`) with 27 read-only compliance tools (French SIREN/SIRET, 31-country EU VAT, live EU VIES Art. 138, live INSEE SIRENE, live OpenPeppol, 7-format Pan-EU + Nordics e-invoicing incl. Factur-X PDF/A-3, Peppol BIS 3.0, XRechnung 3.0, NLCIUS, Norway EHF 3.0, Denmark 0184 CVR, and ISO 20022 SEPA `pain.001`/`pain.008`/`camt.053` XML) returning full-payload SHA-256 receipts, plus a companion Streamable-HTTP MCP server (`/mcp`), OpenAPI 3.1 (`/openapi.json`), and AI Catalog (`/.well-known/ai-catalog.json`). Free Tier-0 sandbox (no account); optional Polar License Keys for high-volume quotas. ([Live Portal](https://compliance.bltech.tech/))
 *   [🔗 Related Protocols & Concepts](#-related-protocols--concepts)
 *   [💬 Community](#-community)
 *   [Contributing](#contributing)
