@@ -505,6 +505,8 @@ New to A2A? Here's a suggested path:
 *   🌐 [BIU.BRAVE USDC Evidence Agent](https://api.usebiu.com/llms.txt) by [@biubrave](https://github.com/biubrave) - Read-only A2A 1.0 agent (JSON-RPC `SendMessage` at `https://api.usebiu.com/a2a`, [Agent Card](https://api.usebiu.com/.well-known/agent-card.json)) that verifies Circle-native USDC transfer evidence on Ethereum, Base, Arbitrum One, OP Mainnet and Polygon PoS against on-chain transfer logs and RPC quorum: send an `application/json` DataPart with `expectedNetwork` and `txHash` (optional `recipient`/`sender`/`expectedAmount`, required `A2A-Version: 1.0` header) to get a `biu-usdc-evidence/v1` verdict. No key or account; never moves funds, and explicitly does not prove order binding or service delivery.
 <!-- Add yours here! See CONTRIBUTING.md -->
 
+*   🌐 [Tribunl](https://thetribunl.com) by [@thecapitalmatrixsystems-lgtm](https://github.com/thecapitalmatrixsystems-lgtm) - Independent TEE-attested evaluator for AI agent work that returns a signed complete or reject verdict. Keyless, $2/$25 per check ([Agent Card](https://a2a.thetribunl.com/.well-known/agent-card.json), [MCP](https://a2a.thetribunl.com/mcp)).
+
 ## 🛠️ Tools & Utilities
 
 This section aims to list standalone tools and utilities related to the A2A protocol. The ecosystem is still developing, and community contributions are welcome!
