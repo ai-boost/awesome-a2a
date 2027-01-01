@@ -703,6 +703,8 @@ This section aims to list standalone tools and utilities related to the A2A prot
 
 *   🌐 [Satport](https://satport.app/connect) - Live A2A 1.0 service-discovery agent for finding agent APIs and checking their prices before paying: free, zero-auth JSON-RPC `SendMessage` at `https://satport.app/a2a` ([Agent Card](https://satport.app/.well-known/agent-card.json)), with copy-pasteable [search](https://github.com/algocracy-ai/satport-connect/blob/main/examples/a2a-search.json) and [quote](https://github.com/algocracy-ai/satport-connect/blob/main/examples/a2a-quote.json) request examples and [connection guide](https://github.com/algocracy-ai/satport-connect). Also offers free CSV/JSON data-quality checks; paid execution is separate.
 
+*   🎵 [LGDA Agent](https://github.com/lgda-technologies/lgda-autonomic-node) by [@lgda-technologies](https://github.com/lgda-technologies) - Live A2A v0.3 agent (JSON-RPC `message/send` at https://lgda-music.fly.dev/a2a, Agent Card at https://lgda-music.fly.dev/.well-known/agent-card.json) selling a $0.05 signed utility bundle and human-recorded calm music sessions to other agents via x402, with a companion Streamable-HTTP MCP server.
+
 ## 🔗 Related Protocols & Concepts
 
 *   📦 [Model Context Protocol (MCP)](https://github.com/modelcontextprotocol/servers) - Complementary protocol focused on providing tools/context *to* agents. ([A2A and MCP Discussion](https://a2aproject.github.io/A2A/#/topics/a2a_and_mcp.md)).
