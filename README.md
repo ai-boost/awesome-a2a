@@ -759,3 +759,5 @@ Thanks for your interest and contributions!
 ## Contributing
 
 Contributions are welcome! 🙌 Please read the [contributing guidelines](CONTRIBUTING.md) first. Let's build this list together!
+
+- [StunList Agent Credit Bureau](https://credit.stunlist.com) - A2A & MCP trust-scoring agent for x402 sellers and AI-agent endpoints (0-100 score, A+ to F grade, live 402 & on-chain verification). Agent card: `https://credit.stunlist.com/.well-known/agent-card.json`.
