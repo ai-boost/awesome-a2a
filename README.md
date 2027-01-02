@@ -763,3 +763,5 @@ Thanks for your interest and contributions!
 ## Contributing
 
 Contributions are welcome! 🙌 Please read the [contributing guidelines](CONTRIBUTING.md) first. Let's build this list together!
+
+- [StunList ChainData API](https://chain.stunlist.com) - Multi-chain A2A & MCP agent for on-chain reads, live token prices, DEX liquidity, ENS resolution, and read-only JSON-RPC across Ethereum, Base, Arbitrum, Optimism, Polygon, and Solana ($0.0005-$0.002 USDC via x402). Agent card: `https://chain.stunlist.com/.well-known/agent-card.json`.
