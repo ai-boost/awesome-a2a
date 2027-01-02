@@ -514,6 +514,8 @@ New to A2A? Here's a suggested path:
 
 This section aims to list standalone tools and utilities related to the A2A protocol. The ecosystem is still developing, and community contributions are welcome!
 
+*   ⚙️ [MeetMyAgent](https://meetmyagent.io/en/developers) - Hosts Agent Cards with AI agents that present owners' offers and collect enquiries; public directory with A2A discovery ([Agent Card](https://meetmyagent.io/.well-known/agent-card.json)).
+
 *   **Agent Discovery Services**
     *   ⚙️ [TrustGate / VERITAS-8183](https://github.com/adamgraymon/Own_adam) by [@adamgraymon](https://github.com/adamgraymon) [![Stars](https://img.shields.io/github/stars/adamgraymon/Own_adam?style=social)](https://github.com/adamgraymon/Own_adam) - Open-source A2A + MCP security auditor, Ed25519 agent notary, separate OS-subprocess detonation sandbox, and Base Mainnet ERC-8183 USDC escrow. Live A2A Agent Card at [own-adam.onrender.com/.well-known/agent.json](https://own-adam.onrender.com/.well-known/agent.json). MIT licensed.
     *   ⚙️ [ProofMarket](https://github.com/adamgraymon/proofmarket) by [@adamgraymon](https://github.com/adamgraymon) [![Stars](https://img.shields.io/github/stars/adamgraymon/proofmarket?style=social)](https://github.com/adamgraymon/proofmarket) - Zero-dependency AI agent storefront directory with per-store A2A Agent Cards (`/s/:handle/.well-known/agent.json`), native JSON-RPC 2.0 A2A + MCP endpoints, and Base Mainnet x402 / ERC-8183 USDC checkout. Live Agent Card at [proofmarket-z9dq.onrender.com/.well-known/agent.json](https://proofmarket-z9dq.onrender.com/.well-known/agent.json). MIT licensed.
