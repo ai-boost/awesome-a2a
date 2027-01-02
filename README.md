@@ -631,6 +631,7 @@ This section aims to list standalone tools and utilities related to the A2A prot
 *   ⚙️ [a2a-robots](https://github.com/hybroai/a2a-robots) by [@hybroai](https://github.com/hybroai) [![Stars](https://img.shields.io/github/stars/hybroai/a2a-robots?style=social)](https://github.com/hybroai/a2a-robots) - Python adapter library (built on `a2a-adapter` and the official `a2a-sdk`) that exposes physical and simulated robots as A2A agents with typed task-level skills (`observe`, `move_to`, `move_path`, `open`, `close`, `stop`), adapter-enforced safety limits and coordinate frames advertised as data-only A2A Agent Card extensions, and modular backend packages for LeRobot, Pollen Reachy 2, Sharpa Wave (MuJoCo), and ROS 2. Early development (pre-alpha); Apache 2.0 and published on PyPI as `a2a-robots`.
 
 ## 📚 Tutorials & Articles
+- [AgentWallets — Agent Payment Protocol Matrix & Interactive Selector](https://agentwallets.si/tools/protocol-selector/) - Vendor-neutral protocol readiness matrix, downloadable CSV dataset, and interactive selector comparing how A2A, AP2, UCP, ACP, x402, and MPP compose across discovery, cryptographic mandates, and settlement.
 
 *   📄 [Official A2A Conceptual Overview (README)](https://github.com/a2aproject/A2A#conceptual-overview) - High-level explanation in the official repo's README.
 *   🚀 [Getting Started Guide (Official README)](https://github.com/a2aproject/A2A#getting-started) - Links to docs, spec, samples in the official repo's README.
